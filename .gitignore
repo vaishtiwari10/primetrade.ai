@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Editor / IDE configs
+.vscode/
+.idea/
+
+# OS metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini

@@ -1,0 +1,20 @@
+2026-07-06 15:28:58,104 - INFO - Job started at 2026-07-06T15:28:58.104323
+2026-07-06 15:28:58,104 - INFO - Loading config from: config.yaml
+2026-07-06 15:28:58,106 - INFO - Config loaded + validated (seed=42/window=5/version=v1)
+2026-07-06 15:28:58,110 - INFO - Random seed set to 42
+2026-07-06 15:28:58,110 - INFO - Loading dataset from: data.csv
+2026-07-06 15:28:58,126 - INFO - Rows loaded: 10000
+2026-07-06 15:28:58,126 - INFO - Processing steps started: rolling mean and signal generation
+2026-07-06 15:28:58,129 - INFO - Processing steps completed successfully.
+2026-07-06 15:28:58,129 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.499, "latency_ms": 3, "seed": 42, "status": "success"}
+2026-07-06 15:28:58,132 - INFO - Job end + status: success
+2026-07-06 15:36:49,860 - INFO - Job started at 2026-07-06T15:36:49.860384
+2026-07-06 15:36:49,860 - INFO - Loading config from: config.yaml
+2026-07-06 15:36:49,860 - INFO - Config loaded + validated (seed=42/window=5/version=v1)
+2026-07-06 15:36:49,860 - INFO - Random seed set to 42
+2026-07-06 15:36:49,860 - INFO - Loading dataset from: data.csv
+2026-07-06 15:36:49,894 - INFO - Rows loaded: 10000
+2026-07-06 15:36:49,896 - INFO - Processing steps started: rolling mean and signal generation
+2026-07-06 15:36:49,904 - INFO - Processing steps completed successfully.
+2026-07-06 15:36:49,906 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.499, "latency_ms": 8, "seed": 42, "status": "success"}
+2026-07-06 15:36:49,913 - INFO - Job end + status: success
