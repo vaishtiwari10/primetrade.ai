@@ -14,7 +14,7 @@ A reproducible, observable, and deployment-ready MLOps batch processing pipeline
 1. **Determinism**: The random seed from `config.yaml` is set for Python and NumPy's random number generators.
 2. **NaN Handling**: To match the target `signal_rate` of `0.4990`, the initial `window - 1` rows (which have NaN values due to the rolling window) are backward-filled (`bfill()`). This ensures a consistent calculation across all 10,000 rows.
 3. **Observability**: Structured logs are written to a user-provided log file and `stderr`. Machine-readable success or error metrics are written to JSON and printed to `stdout` for downstream integration.
-
+4. **Containerized Execution:** The project includes a Docker configuration to ensure consistent execution across different environments, reducing dependency and version-related issues.
 ---
 
 ## Local Run Instructions
